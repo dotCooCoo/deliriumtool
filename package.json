@@ -38,6 +38,6 @@
     "eslint-config-prettier": "10.2.0",
     "globals": "17.15.1",
     "prettier": "3.10.3",
-    "wrangler": "4.176.0"
+    "wrangler": "4.176.2"
   }
 }
